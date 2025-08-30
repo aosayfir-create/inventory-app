@@ -1,0 +1,30 @@
+{
+    "PRJ": {
+        "name": "Projector",
+        "description": "Projectors and display devices"
+    },
+    "WHB": {
+        "name": "Smart Board",
+        "description": "Interactive and smart boards"
+    },
+    "SPK": {
+        "name": "Speakers",
+        "description": "Sound systems and speakers"
+    },
+    "CAM": {
+        "name": "Camera",
+        "description": "Surveillance and recording cameras"
+    },
+    "MIC": {
+        "name": "Microphone",
+        "description": "Microphones and recording devices"
+    },
+    "SCR": {
+        "name": "Display Screen",
+        "description": "Display screens and televisions"
+    },
+    "TAB": {
+        "name": "Tablet",
+        "description": "Tablet devices"
+    }
+}

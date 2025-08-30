@@ -1,0 +1,99 @@
+{
+    "asset_types": {
+        "CLR": {
+            "name": "Classroom",
+            "coding": "sequential",
+            "numbering": "by_floor",
+            "description": "Teaching halls and classrooms"
+        },
+        "OFC": {
+            "name": "Office",
+            "coding": "sequential",
+            "numbering": "by_floor",
+            "description": "Administrative offices and faculty offices"
+        },
+        "MTR": {
+            "name": "Meeting Room",
+            "coding": "sequential",
+            "numbering": "by_floor",
+            "description": "Meeting and conference rooms"
+        },
+        "DTR": {
+            "name": "Server Room",
+            "coding": "sequential",
+            "numbering": "by_building",
+            "description": "Server room and network hub"
+        },
+        "IER": {
+            "name": "Internet Room",
+            "coding": "sequential",
+            "numbering": "by_floor",
+            "description": "Internal electrical rooms"
+        },
+        "WC": {
+            "name": "Restroom",
+            "coding": "sequential",
+            "numbering": "by_floor",
+            "description": "Restrooms and bathrooms"
+        },
+        "CAF": {
+            "name": "Cafeteria",
+            "coding": "sequential",
+            "numbering": "by_building",
+            "description": "Cafeterias and restaurants"
+        },
+        "COR": {
+            "name": "Corridor",
+            "coding": "sequential",
+            "numbering": "by_floor",
+            "description": "Corridors and hallways"
+        },
+        "PKG": {
+            "name": "AC Package",
+            "coding": "sequential",
+            "numbering": "by_building",
+            "description": "Air conditioning package units"
+        },
+        "MSQ": {
+            "name": "Mosque",
+            "coding": "sequential",
+            "numbering": "by_building",
+            "description": "Mosques and prayer areas"
+        },
+        "THR": {
+            "name": "Theater",
+            "coding": "sequential",
+            "numbering": "by_building",
+            "description": "Theaters and performance halls"
+        },
+        "IWH": {
+            "name": "Warehouse",
+            "coding": "sequential",
+            "numbering": "by_floor",
+            "description": "Warehouses and storage areas"
+        },
+        "LAB": {
+            "name": "Laboratory",
+            "coding": "sequential",
+            "numbering": "by_floor",
+            "description": "Scientific and technical laboratories and computer labs"
+        },
+        "PRK": {
+            "name": "Parking",
+            "coding": "sequential",
+            "numbering": "by_building",
+            "description": "Parking areas and garages"
+        },
+        "ELV": {
+            "name": "Elevator",
+            "coding": "sequential",
+            "numbering": "global",
+            "description": "Elevators"
+        }
+    },
+    "rom_choices": [
+        "CLR",
+        "OFC",
+        "MTR"
+    ]
+}
